@@ -1,34 +1,32 @@
 <h1 align="center">
-    <img width="600" src="public/assets/índice.svg" />
+  <img width="500" src="public/assets/índice.svg" alt="Casa Criativa" />
 </h1>
 
-<p align="center">
-  Um site onde você pode guardar suas ideais.
-</p>
+<p align="center">Um site para guardar suas ideias de forma simples.</p>
 
-📌 Sobre o Casa Criativa
-------------------
-Seu desenvolvimento ocorreu durante a semana OmniStack 11. O site surgiu com o objetivo de ajudar pessoas a poderem ter onde guardar suas ideias de uma maneira simples. 
+<p align="center">![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Nunjucks](https://img.shields.io/badge/Nunjucks-1C4913?style=for-the-badge&logo=nunjucks&logoColor=white)</p>
 
-<img src="public/assets/index.PNG" alt="Página index">
-<img src="public/assets/new.PNG" alt="Página nova ideia">
-<img src="public/assets/ideas.PNG" alt="Página ideias">
+## 📌 Sobre
 
-🚀 Tecnologias:
-------------------
-- CSS 
-- HTML
-- JavaScript
-- Node.js
-- SQL
+Projeto de estudo da **Rocketseat**. O site permite cadastrar ideias com título, categoria, imagem, descrição e link, e consultar todas as ideias salvas.
 
-💻 Começando:
-------------------
-1. Clone este repositório usando: `https://github.com/miliotte/casa_criativa.git`
-2. Vá para o diretório apropriado: `cd workshopdev-casacriativa`
-3. Para instalar todas as dependências, no terminal digite: `npm install`
-4. Digite no terminal  `npm run dev` para iniciar o projeto
-5. No navegador, digite `http://localhost:3333`
+<img src="public/assets/index.PNG" alt="Página inicial">
+<img src="public/assets/new.PNG" alt="Nova ideia">
+<img src="public/assets/ideas.PNG" alt="Lista de ideias">
 
-------------------
-Feito com :black_heart: by [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte-cruz-a430a0166/)
+## ▶️ Como executar
+
+Precisa do [Node.js](https://nodejs.org/) 20 ou superior.
+
+```bash
+git clone https://github.com/Miliotte/casa_criativa.git
+cd casa_criativa
+npm install
+npm run dev
+```
+
+Acesse `http://localhost:3000` no navegador.
+
+---
+
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
